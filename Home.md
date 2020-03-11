@@ -2,3 +2,5 @@
 
 In this wiki all the assignments will be documented by week.
 
+Inhoud
+- [Opdracht 1.1](https://github.com/Mokerstier/browser-technologies-1920/wiki/1.1-Opdracht---breek-het-web)
