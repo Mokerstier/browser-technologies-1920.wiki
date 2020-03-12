@@ -1,0 +1,1 @@
+Link naar de beschrijving van de problemen -> [hier](https://github.com/Mokerstier/Oba-FaceApp/blob/master/README.md#browser-technologies)
